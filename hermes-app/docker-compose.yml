@@ -29,7 +29,7 @@ services:
       - SECRET_KEY=${SECRET_KEY:?SECRET_KEY must be set in hermes-app/.env}
       - SESSION_COOKIE_SECURE=1
       # Used to build password-reset links (never trust the request Host header).
-      - APP_BASE_URL=https://hawkscan.tech
+      - APP_BASE_URL=https://deals.hawkscan.tech
 
   hawkscan-worker:
     build: .
